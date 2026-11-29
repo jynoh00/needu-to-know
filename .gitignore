@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+GUIDE.local.md
+.idea/
+
+# 임시 글 (배포 안 함)
+content/posts/2026-11-28-hello-needu-to-know.md
+content/posts/2026-11-28-style-guide.md
+
+# 로컬 문서
+docs/

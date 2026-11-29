@@ -1,0 +1,37 @@
+{
+  "title": "NeedU to Know",
+  "description": "NeedU를 만들며 쓴 기술을 다시 정리하고, 겪은 문제와 결정을 돌아보는 블로그",
+  "hero": {
+    "lines": [
+      "NeedU를 만들며 쓴 기술을 다시 정리하고,",
+      "겪은 문제와 내린 결정을 돌아봅니다."
+    ]
+  },
+  "author": "노주연",
+  "lang": "ko",
+  "github": "https://github.com/jynoh00",
+  "links": [
+    {
+      "label": "NeedU",
+      "href": "https://github.com/100-hours-a-week/KTB4-4th-BE"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/jynoh00"
+    }
+  ],
+  "categories": {
+    "tech": {
+      "label": "기술 정리",
+      "description": "프로젝트에서 쓴 기술의 개념과 동작 원리를 다시 정리합니다."
+    },
+    "troubleshooting": {
+      "label": "문제 해결",
+      "description": "문제를 발견하고, 원인을 찾아 해결한 기록입니다."
+    },
+    "retro": {
+      "label": "회고",
+      "description": "팀으로 협업하며 겪은 일들을 돌아봅니다."
+    }
+  }
+}
